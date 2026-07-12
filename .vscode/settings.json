@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "memory": "c",
+        "tuple": "c",
+        "type_traits": "c",
+        "utility": "c",
+        "xutility": "c",
+        "usart_model.h": "c",
+        "initializer_list": "cpp",
+        "xstring": "cpp",
+        "string": "cpp"
+    }
+}

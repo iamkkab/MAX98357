@@ -1,0 +1,15 @@
+# Keil MDK 编译产物
+Objects/
+Listings/
+
+# Keil 个人配置（含本机路径、用户名、调试器设置）
+*.uvguix.*
+*.uvoptx
+JLinkSettings.ini
+JLinkLog.txt
+
+# VSCode 本机配置（含本地 Keil 安装路径）
+.vscode/c_cpp_properties.json
+.vscode/*.log
+.vscode/*.log.lock
+.vscode/keil-assistant.log
